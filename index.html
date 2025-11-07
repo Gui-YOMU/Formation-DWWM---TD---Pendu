@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/styles/style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <h1>Le Jeu du Pendu</h1>
+    </header>
+    <main>
+        <div id="rules">
+            <h2>Les règles</h2>
+            <p>Devinez le mot en proposant des lettres avec le minimum de tentatives.</p>
+            <p>Attention : si vous faites trop d'erreurs, vous finirez "pendu".</p>
+            <p>Pour proposer une lettre, vous pouvez la sélectionner à l'écran ou la taper directement sur le
+                clavier.</p>
+            <button type="button" id="start">Commencer</button>
+        </div>
+        <div id="gameScreen">
+            <div id="userInterface">
+                <div id="wordDisplay"></div>
+                <input id="letterChoice"></input>
+                <dialog id="invalid">Entrée invalide</dialog>
+            </div>
+            <div id="hangmanDisplay">
+                <img src="./assets/images/hangman0.png" id="hangman" alt="hangman">
+            </div>
+        </div>
+        <dialog id="endScreen">
+            <h2>La partie est terminée.</h2>
+            <p id="comment"></p>
+            <p>Voulez-vous rejouer ?</p>
+            <button type="button" id="restart">Oui</button>
+            <button type="button" id="stop">Non</button>
+        </dialog>
+    </main>
+    <footer>
+
+    </footer>
+
+    <script src="./assets/scripts/script.js"></script>
+</body>
+
+</html>
