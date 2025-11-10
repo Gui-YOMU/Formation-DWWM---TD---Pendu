@@ -96,7 +96,6 @@ dialog#invalid {
 div#hangmanDisplay {
     width: 400px;
     height: 400px;
-    
 }
 
 div#hangmanDisplay img {
@@ -164,4 +163,57 @@ footer button.goodLetter {
 
 footer button.badLetter {
     background-color: lightcoral;
+}
+
+@media screen and (max-width: 1200px) {
+    div#userInterface {
+        gap: 50px;
+        height: 300px;
+    }
+
+    div#hangmanDisplay {
+        width: 300px;
+        height: 300px;
+    }
+
+    dialog#endScreen {
+        margin-top: 200px;
+    }
+}
+
+@media screen and (max-width: 968px) {
+    div#userInterface {
+        gap: 40px;
+        height: 200px;
+    }
+
+    div#hangmanDisplay {
+        width: 200px;
+        height: 200px;
+    }
+
+    dialog#endScreen {
+        margin-top: 100px;
+    }
+}
+
+@media screen and (max-width: 720px) {
+    div#userInterface {
+        gap: 30px;
+        height: 125px;
+    }
+
+    div#hangmanDisplay {
+        width: 125px;
+        height: 125px;
+    }
+
+    div#wordDisplay {
+        height: 50%;
+        font-size: 30px;
+    }
+
+    dialog#endScreen {
+        margin-top: 70px;
+    }
 }
